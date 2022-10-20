@@ -1,0 +1,1 @@
+This wiki-entry aims at laying out a roadmap on where ros_team_workspace is developing to. 
