@@ -6,10 +6,11 @@ This wiki-entry aims at laying out a roadmap on where ros_team_workspace is evol
 * Introduction of a python based CLI.
 
 **Midterm:**
-* Migrate to python.
+* Creation of boilerplate code with python.
 
 **Lonterm:**
 * Improve workspace interaction and management. 
 
 ## Tools to considere:
 **Python:**
+* emPy -> https://pypi.org/project/empy/
