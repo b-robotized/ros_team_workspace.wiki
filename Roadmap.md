@@ -12,5 +12,6 @@ This wiki-entry aims at laying out a roadmap on where ros_team_workspace is evol
 * Improve workspace interaction and management. 
 
 ## Tools to considere:
-**Python:**
+### Python tools:
+**Code generation:**
 * emPy -> https://pypi.org/project/empy/
