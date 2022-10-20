@@ -15,3 +15,4 @@ This wiki-entry aims at laying out a roadmap on where ros_team_workspace is evol
 ### Python tools:
 **Code generation:**
 * emPy -> https://pypi.org/project/empy/
+* cookiecutter -> https://cookiecutter.readthedocs.io/en/1.7.2/
